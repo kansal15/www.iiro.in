@@ -493,7 +493,7 @@ a.row:hover .ico-arrow { color: var(--ink); transform: translate(2px, -2px); }
 .resgroups .row__title { font-size: 16px; }
 
 /* --------------------------------------------------------------- people */
-.members { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; }
+.members { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 520px; }
 .member__link { display: flex; flex-direction: column; height: 100%; background: var(--surface); border-radius: var(--r-card); padding: 12px 12px 22px; box-shadow: 0 0 0 1px var(--ring); transition: transform .5s var(--ease), box-shadow .4s var(--ease); }
 .member__link:hover { transform: translateY(-4px); box-shadow: var(--sh-float); }
 .member__img, .profile__img { position: relative; display: block; aspect-ratio: 4 / 5; border-radius: var(--r-img); overflow: hidden; background: var(--mist); }
@@ -677,7 +677,7 @@ a.row:hover .ico-arrow { color: var(--ink); transform: translate(2px, -2px); }
 
 /* ------------------------------------------------------------ responsive */
 @media (max-width: 1100px) {
-  .members { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .members { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .posts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .actors { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .resgroups { grid-template-columns: 1fr; gap: 48px; }
