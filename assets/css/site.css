@@ -891,3 +891,6 @@ a.row:hover .ico-arrow { color: var(--ink); transform: translate(2px, -2px); }
 .phero__aside--photo .art-card { position: relative; z-index: 1; width: 64%; margin: -24% 0 0 auto; }
 @media (min-width: 1100px) { .phero__aside--photo .art-card { margin-right: -5%; } }
 @media (max-width: 640px) { .ph--hero { border-radius: 18px; } .phero__aside--photo .art-card { width: 72%; margin-top: -18%; } }
+
+/* keep top-menu labels on one line */
+.nav__links .nav__link, .nav__links .dd__btn { white-space: nowrap; }
